@@ -136,7 +136,6 @@ docker run -p 3000:3000 feedback-ai
 
 ## 🔗 Connecting to Backend API
 
-The UI currently uses mock data from `src/data/mockData.js`.
 
 To connect to the FastAPI backend:
 
